@@ -23,5 +23,5 @@ Features
 
 My Projects
 1.Student Attendance Management System
-2.Personaql Portfolio Website
+2.Personal Portfolio Website
 
